@@ -2,6 +2,8 @@
 
 Saca los enlaces de Bandcamp, YouTube y SoundCloud de tus feeds de FreshRSS y crea una página de reproductores por feed o categoría.
 
+**[Instalación](#instalación-individual)** · **[Uso](#uso)** · [Documentación](https://volteret4.github.io/docs/proyectos/freshrss_embeeds/)
+
 ## Para qué sirve
 
 Muchos blogs de música enlazan más de lo que se llega a leer. Esto te deja escuchar todo lo enlazado sin abrir artículo por artículo.
@@ -39,6 +41,11 @@ curl -X POST http://localhost:8766/api/update
 ## Instalación desde tumtumpa
 
 Este módulo forma parte de [tumtumpa](https://volteret4.github.io/tumtumpa-web/), que permite elegir qué módulos instalar: [ver la instalación](https://github.com/volteret4/tumtumpa-web#instalación). Allí se llama `freshrss`.
+
+## Uso
+
+- **Versión pública de prueba:** <https://volteret4.github.io/freshrss_embeeds/>.
+- **En tu servidor:** abre <http://localhost:8766> y elige un feed. Las flechas del teclado pasan de página. El botón de la esquina procesa los artículos nuevos; además se actualiza solo cada 7 días (`UPDATE_INTERVAL_DAYS`).
 
 ## Documentación detallada
 
